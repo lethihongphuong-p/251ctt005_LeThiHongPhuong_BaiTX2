@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ngày hội CNTT 2026</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:0;
+        }
+
+        header{
+            background: blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav{
+            background: rgb(0, 21, 116);
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a{
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .container{
+            display: flex;
+        }
+
+        aside{
+            width: 250px;
+            background: #1e1f79;
+            padding: 10px;
+        }
+
+        section{
+            flex: 1;
+            padding: 10px;
+        }
+
+        .card{
+            border: 1px solid rgb(0, 12, 185);
+            padding: 10px;
+            margin-bottom: 110px;
+        }
+
+        button{
+            background: rgb(44, 24, 231);
+            color: rgb(255, 255, 255);
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: rgb(1, 27, 107)
+        }
+
+        footer{
+            background: rgb(89, 111, 233);
+            color: rgb(147, 223, 253);
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NGÀY HỘI CÔNG NGHỆ THÔNG TIN 2026</h1>
+</header>
+
+<nav>
+    <a href="#">Giới thiệu</a>
+    <a href="#">Lịch trình</a>
+    <a href="#">Diễn giả</a>
+    <a href="#">Cuộc thi</a>
+    <a href="#">Liên hệ</a>
+</nav>
+
+<div class="container">
+
+    <aside>
+        <h3>Mục đang chọn</h3>
+        <p id="chon">Chưa chọn</p>
+
+        <h3>MSSV</h3>
+        <p>251CTT005</p>
+
+        <h3>Họ tên</h3>
+        <p>Lê Thị Hồng Phương</p>
+    </aside>
+
+    <section>
+
+        <h2>Các hoạt động</h2>
+
+        <div class="card">
+            <h3>Hackathon</h3>
+            <p>Điểm thưởng: 100</p>
+
+            <button onclick="hienThi('Hackathon',100)">
+                Chi tiết
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>AI Challenge</h3>
+            <p>Điểm thưởng: 80</p>
+
+            <button onclick="hienThi('AI Challenge',80)">
+                Chi tiết
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Robotics</h3>
+            <p>Điểm thưởng: 60</p>
+
+            <button onclick="hienThi('Robotics',60)">
+                Chi tiết
+            </button>
+        </div>
+
+        <h2>Hoạt động đã chọn</h2>
+        <p id="hoatdong">Chưa chọn</p>
+
+        <h2>Điểm thưởng</h2>
+        <p id="diem">0</p>
+
+    </section>
+
+</div>
+
+<footer>
+    © 2026 Ngày hội CNTT
+</footer>
+
+<script>
+function hienThi(ten, diem){
+    document.getElementById("chon").innerHTML = ten;
+    document.getElementById("hoatdong").innerHTML = ten;
+    document.getElementById("diem").innerHTML = diem;
+}
+</script>
+
+</body>
+</html>
